@@ -1,0 +1,6 @@
+I. ¿Compila exitosamente? ¿Por qué?
+Si, el programa compila correctamente. La clase derivada hereda publicamente de la clase base y el constructor de la clase derivada llama al constructor de la clase base usando la lista de inicializacion. Ademas, el metodo unMetodo es publico en la clase base, por lo que puede ejecutarse desde el main. El atributo unaVar es protected, lo que permite que la clase derivada lo herede correctamente sin exponerlo fuera de la jerarquia de clases.
+
+II. ¿Qué resultado se obtiene luego de su ejecución?
+En el main se crea un objeto de tipo ClaseDerivada llamado obj1 con valor inicial 50. Esto hace que el constructor de ClaseBase inicialice unaVar con ese valor. Despues, al llamar al metodo unMetodo(), se imprime en pantalla:
+unaVar = 50
